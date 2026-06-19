@@ -1,0 +1,4 @@
+dt.api.url.remote=https://wlg5614d.dev.dynatracelabs.com/api/v2/otlp/v1/traces
+dt.api.url.local=https://wlg5614d.local.dynatrace.org:9997/e/wlg5614d/api/v2/otlp/v1/traces
+dt.api.token.remote=
+dt.api.token.local=
